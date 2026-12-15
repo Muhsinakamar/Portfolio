@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" role="img"><title>Medical multi-agent system concept illustration</title><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2dd4bf"/><stop offset="1" stop-color="#3b82f6"/></linearGradient><radialGradient id="b" cx=".3" cy=".2" r="1"><stop offset="0" stop-color="#12304a"/><stop offset="1" stop-color="#080B12"/></radialGradient></defs><rect width="800" height="450" fill="url(#b)"/>
+<rect x="90" y="50" width="620" height="350" rx="24" fill="rgba(255,255,255,.03)" stroke="#22d3ee" stroke-opacity=".4" stroke-dasharray="10 8"/>
+<g stroke="url(#g)" stroke-width="2.5" opacity=".8"><path d="M400 225 L220 130M400 225 L580 130M400 225 L220 320M400 225 L580 320M400 225 L400 95"/></g>
+<g fill="#0a121e" stroke="#22d3ee" stroke-width="2.5"><circle cx="220" cy="130" r="30"/><circle cx="580" cy="130" r="30"/><circle cx="220" cy="320" r="30"/><circle cx="580" cy="320" r="30"/><circle cx="400" cy="95" r="26"/></g>
+<circle cx="400" cy="225" r="48" fill="url(#g)"/><circle cx="400" cy="225" r="64" fill="none" stroke="#2dd4bf" stroke-opacity=".4"/>
+<g fill="#22d3ee"><circle cx="220" cy="130" r="9"/><circle cx="580" cy="130" r="9"/><circle cx="220" cy="320" r="9"/><circle cx="580" cy="320" r="9"/><circle cx="400" cy="95" r="8"/></g>
+<path d="M388 225h24M400 213v24" stroke="#080B12" stroke-width="6" stroke-linecap="round"/>
+</svg>

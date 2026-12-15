@@ -1,0 +1,39 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@property --a { syntax: "<angle>"; inherits: false; initial-value: 0deg; }
+
+html { scroll-behavior: smooth; scroll-padding-top: 80px; }
+body { @apply bg-ink font-sans text-slate-100 antialiased; overflow-x: hidden; }
+h1, h2, h3 { @apply font-display; }
+:focus-visible { outline: 2px solid #22d3ee; outline-offset: 3px; border-radius: 6px; }
+
+@layer components {
+  .glass { @apply rounded-2xl border border-cyan/15 bg-white/[0.04] backdrop-blur-md; }
+  .grad-text { @apply bg-gradient-to-r from-teal via-cyan to-azure bg-clip-text text-transparent; }
+  .btn { @apply inline-flex min-h-[44px] items-center gap-2 rounded-full border border-cyan/20 bg-white/[0.04] px-6 py-3 font-display text-[15px] font-medium transition-shadow hover:border-cyan hover:shadow-[0_0_30px_rgba(34,211,238,.35)]; }
+  .btn-p { @apply border-0 bg-gradient-to-r from-teal via-cyan to-azure font-bold text-[#04111a]; }
+  .tag { @apply rounded-full border border-cyan/20 px-3.5 py-1.5 text-[13px] transition hover:-translate-y-0.5 hover:border-cyan hover:bg-cyan/10; }
+}
+
+.ring { position: absolute; inset: 0; border-radius: 9999px; border: 2px solid transparent;
+  background: conic-gradient(from 0deg, #2dd4bf, #3b82f6, transparent 60%, #22d3ee) border-box;
+  -webkit-mask: linear-gradient(#000 0 0) padding-box, linear-gradient(#000 0 0);
+  -webkit-mask-composite: xor; mask-composite: exclude; animation: spin 8s linear infinite; }
+.ring-2 { inset: -22px; opacity: .4; animation-duration: 14s; animation-direction: reverse; }
+.glow-border { background: linear-gradient(#080B12, #080B12) padding-box,
+  conic-gradient(from var(--a), #2dd4bf, transparent 30%, #3b82f6, transparent 70%, #2dd4bf) border-box;
+  border: 2px solid transparent; animation: ba 6s linear infinite; }
+.blob { position: fixed; border-radius: 9999px; filter: blur(90px); opacity: .22; pointer-events: none; z-index: 0; animation: drift 18s ease-in-out infinite alternate; }
+.float { animation: fl 5s ease-in-out infinite alternate; }
+@keyframes spin { to { transform: rotate(360deg); } }
+@keyframes ba { to { --a: 360deg; } }
+@keyframes drift { to { transform: translate(60px, 40px) scale(1.15); } }
+@keyframes fl { to { transform: translateY(-16px) rotate(2deg); } }
+@keyframes blink { 50% { opacity: 0; } }
+.caret::after { content: "|"; color: #22d3ee; animation: blink 1s steps(1) infinite; }
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; }
+  html { scroll-behavior: auto; }
+}
